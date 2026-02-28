@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexGen | Discover the Future of AI</title>
+    <meta name="description"
+        content="A curated directory of the 30 most powerful AI tools of 2026. Explore productivity, creativity, and coding AI platforms.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="glass fade-in">
+        <a href="#" class="logo">NexGen.</a>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#tools">Tools</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <button class="theme-toggle" id="theme-toggle">🌙</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1 class="fade-in">Explore the 30 Most Powerful AI Tools of 2026</h1>
+        <p class="fade-in">Discover how artificial intelligence is redefining productivity, creativity, and the
+            frontiers of human innovation. Curated for the next generation of creators.</p>
+        <a href="#tools" class="btn-primary fade-in">Explore Tools</a>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats glass fade-in">
+        <div class="stat-item">
+            <span class="counter" id="stat-tools" data-target="30">0</span>
+            <span class="stat-label">AI Tools</span>
+        </div>
+        <div class="stat-item">
+            <span class="counter" data-target="5">0</span>
+            <span class="stat-label">Categories</span>
+        </div>
+        <div class="stat-item">
+            <span class="counter" data-target="2026">0</span>
+            <span class="stat-label">Updated for 2026</span>
+        </div>
+        <div class="stat-item">
+            <span class="counter" data-target="100">0</span>
+            <span class="stat-label">Global Innovations</span>
+        </div>
+    </section>
+
+    <!-- Featured Tool -->
+    <section class="search-container" id="tools">
+        <div class="glass tool-card featured-card fade-in" style="width: 100%; max-width: 800px; margin-bottom: 50px;">
+            <div class="tool-header">
+                <span class="tool-category">Featured Tool of the Month</span>
+                <span class="price-tag">Freemium</span>
+            </div>
+            <h2 class="tool-name" style="font-size: 2.5rem;">ChatGPT</h2>
+            <p class="tool-desc" style="-webkit-line-clamp: unset;">The world's most advanced conversational AI.
+                OpenAI's ChatGPT continues to lead the industry in natural language processing, coding assistance, and
+                creative problem-solving.</p>
+            <div class="tool-actions">
+                <a href="https://chat.openai.com" target="_blank" class="btn-primary" style="padding: 12px 30px;">Try
+                    Now</a>
+            </div>
+        </div>
+
+        <h2 class="fade-in">Find Your Perfect AI Partner</h2>
+        <input type="text" class="search-bar glass fade-in"
+            placeholder="Search for AI tools (e.g. Gemini, Midjourney...)">
+
+        <div class="categories fade-in">
+            <button class="cat-btn active">All</button>
+            <button class="cat-btn">Chat AI</button>
+            <button class="cat-btn">Image AI</button>
+            <button class="cat-btn">Video AI</button>
+            <button class="cat-btn">Coding AI</button>
+            <button class="cat-btn">Productivity AI</button>
+        </div>
+    </section>
+
+    <!-- Tools Grid -->
+    <div class="tools-grid">
+        <!-- Tools will be injected by JavaScript -->
+    </div>
+
+    <!-- About Section -->
+    <section class="about fade-in" id="about"
+        style="max-width: 800px; margin: 100px auto; text-align: center; padding: 0 20px;">
+        <h2 style="margin-bottom: 20px; font-size: 2.5rem;">About NexGen</h2>
+        <p style="opacity: 0.8; font-size: 1.1rem;">NexGen is more than just a directory; it's a gateway to the future.
+            Our mission is to curate the most impactful AI platforms, helping professionals, developers, and hobbyists
+            navigate the rapidly evolving landscape of artificial intelligence. Every tool listed is vetted for
+            performance, utility, and innovation.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="fade-in" id="contact"
+        style="background: var(--primary-light); padding: 60px 20px; text-align: center; margin-top: 100px;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h3 class="logo" style="margin-bottom: 20px;">NexGen.</h3>
+            <div class="nav-links" style="display: flex; justify-content: center; margin-bottom: 30px; gap: 40px;">
+                <a href="#">Twitter</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Discord</a>
+                <a href="#">Contact</a>
+            </div>
+            <p style="opacity: 0.6; font-size: 0.85rem;">&copy; 2026 NexGen. All Rights Reserved. Designed for the
+                Future.</p>
+        </div>
+    </footer>
+
+    <!-- Modal Detail Popup -->
+    <div class="modal">
+        <div class="modal-content glass">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <h2 class="tool-name">Tool Name</h2>
+            <p class="modal-cat" style="margin-bottom: 10px; font-weight: 600; color: var(--primary);"></p>
+            <p class="modal-price" style="margin-bottom: 20px; font-size: 0.9rem; opacity: 0.7;"></p>
+            <p class="modal-desc" style="margin-bottom: 30px; line-height: 1.8;"></p>
+            <a href="#" target="_blank" class="btn-primary modal-btn">Visit Website</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
